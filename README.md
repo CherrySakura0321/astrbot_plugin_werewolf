@@ -7,7 +7,7 @@
 [![AstrBot](https://img.shields.io/badge/AstrBot-v4.5.0+-blue)](https://github.com/Soulter/AstrBot)
 [![Python](https://img.shields.io/badge/Python-3.8+-green)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-orange)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-v3.2.0-red)](https://github.com/Sakura520222/astrbot_plugin_werewolf)
+[![Version](https://img.shields.io/badge/Version-v3.2.0-red)](https://github.com/CherrySakura0321/astrbot_plugin_werewolf)
 
 </div>
 
